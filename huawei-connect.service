@@ -1,0 +1,12 @@
+[Unit]
+Description=Start Huawei E3372 mobile data session
+After=systemd-networkd.service
+
+[Service]
+Type=oneshot
+Environment=HUAWEI_APN=free
+ExecStart=/usr/local/bin/huawei-connect
+TimeoutStartSec=120
+
+[Install]
+WantedBy=multi-user.target

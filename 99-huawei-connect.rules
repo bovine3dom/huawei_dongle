@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="net", DRIVERS=="huawei_cdc_ncm", TAG+="systemd", ENV{SYSTEMD_WANTS}+="huawei-connect.service"
